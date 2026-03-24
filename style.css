@@ -2,13 +2,19 @@ html {
   font-family: sans-serif;
 }
 
+body {
+  background-color: black;
+}
+
 .outermost-grid {
   display: grid;
   grid-template-columns: 1fr 4fr;
   grid-template-rows: 1fr 5fr;
   /* hmmmmmmmmmmm */
-  width: 100vw;
+  width: 75vw;
   height: 100vh;
+  margin: 0 auto;
+  background-color: white;
 }
 
 .sidebar {
@@ -26,10 +32,12 @@ html {
   align-items: center;
 }
 
-.sidebar-icon {
-  background-color: rgba(255 255 255 / 0.5);
-  min-width: 25px;
-  min-height: 25px;
+/*icon placeholder style*/
+.sidebar-icon,
+.header-icon {
+  background-color: rgba(255, 0, 0, 0.5);
+  width: 25px;
+  height: 25px;
 }
 
 .sidebar a {
@@ -45,4 +53,67 @@ html {
 
 .header {
   box-shadow: 0px 3px 6px #999999;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  padding: 25px;
+}
+
+.profile-img-small,
+.profile-img-medium {
+  border-radius: 50%;
+  background-color: rgba(255, 0, 0, 0.5); /*temp*/
+}
+
+.profile-img-small {
+  width: 40px;
+  height: 40px;
+}
+
+.profile-img-medium {
+  width: 60px;
+  height: 60px;
+}
+
+#search-bar {
+  display: grid;
+  grid-template-columns: 25px 1fr;
+  gap: 25px;
+  align-items: center;
+}
+
+input[type="search"] {
+  background-color: #dddddd;
+  border-radius: 1em;
+  border: none;
+}
+
+#notification-panel {
+  display: grid;
+  grid-template-columns: 25px 40px 1fr;
+  gap: 25px;
+  align-items: center;
+  margin-left: auto;
+  margin-right: 75px;
+}
+
+#salutation {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 25px;
+  align-items: center;
+}
+
+#header-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 10px 50px 10px 100px;
+}
+
+.header-button {
+  border-radius: 25px;
+  border: none;
+  background-color: #1992d3;
+  color: white;
 }
