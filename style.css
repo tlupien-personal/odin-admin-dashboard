@@ -33,13 +33,8 @@ body {
   align-items: center;
 }
 
-/*icon placeholder style*/
-.sidebar-icon,
-.header-icon,
-.project-icon {
-  background-color: rgba(255, 0, 0, 0.5);
-  width: 25px;
-  height: 25px;
+.sidebar-icon {
+  fill: white;
 }
 
 .sidebar a {
@@ -48,8 +43,29 @@ body {
   text-decoration: none;
 }
 
-.sidebar-big a {
+.sidebar-big-subgrid {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  gap: 10px;
+  margin-bottom: 50px;
+  margin-left: -10px;
+  align-items: center;
+}
+
+.sidebar-big-icon {
+  fill: white;
+}
+
+.sidebar-big-link a {
   font-size: 1.75rem;
+}
+
+/*icon placeholder style*/
+.header-icon,
+.project-icon {
+  background-color: rgba(255, 0, 0, 0.5);
+  width: 25px;
+  height: 25px;
 }
 
 .header {
