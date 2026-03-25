@@ -60,14 +60,6 @@ body {
   font-size: 1.75rem;
 }
 
-/*icon placeholder style*/
-.header-icon,
-.project-icon {
-  background-color: rgba(255, 0, 0, 0.5);
-  width: 25px;
-  height: 25px;
-}
-
 .header {
   box-shadow: 0px 3px 6px #999999;
   display: grid;
@@ -188,6 +180,11 @@ without the heading being a part of it */
   display: flex;
   justify-content: flex-end;
   gap: 25px;
+}
+
+.project-icon svg {
+  min-height: 25px;
+  fill: #444444;
 }
 
 .announcement-grid {
