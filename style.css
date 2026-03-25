@@ -10,9 +10,7 @@ body {
   display: grid;
   grid-template-columns: 1fr 4fr;
   grid-template-rows: 1fr 5fr;
-  /* hmmmmmmmmmmm */
   width: 75vw;
-  /* height: 100vh; */
   margin: 0 auto;
   background-color: white;
 }
@@ -72,7 +70,6 @@ body {
 .profile-img-small,
 .profile-img-medium {
   border-radius: 50%;
-  background-color: rgba(255, 0, 0, 0.5); /*temp*/
 }
 
 .profile-img-small {
@@ -161,7 +158,7 @@ without the heading being a part of it */
 }
 
 .project-card {
-  border-left: 5px solid #f0b22b; /*hmmmm*/
+  border-left: 10px solid #f0b22b; /*hmmmm*/
   border-radius: 15px;
   box-shadow: 2px 2px 4px #999999;
   background-color: white;
