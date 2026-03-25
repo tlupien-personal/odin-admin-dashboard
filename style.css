@@ -20,6 +20,16 @@ body {
   background-color: #1992d3;
   padding: 25px;
   font-weight: 600;
+  position: relative
+}
+
+.attribution {
+  font-size: 0.67rem;
+  color: white;
+  margin-top: 0 auto;
+  position: absolute;
+  bottom: 0;
+  text-align: center;
 }
 
 .sidebar-subgrid {
